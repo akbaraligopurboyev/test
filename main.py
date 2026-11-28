@@ -1,1 +1,7 @@
-print("hello world")
+
+moshinalar = ("bmw", "Mercedes", "Chevrolet")
+
+
+
+
+print(moshinalar)
