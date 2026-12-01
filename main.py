@@ -1,13 +1,38 @@
+# mowna = {"ism" : "BMW",
+#          "yosh" : 2026,
+#          "shahhar" : "Germaniya",
+#          "rangi" : "qora",
+#          "Narhi" : "840.000$"}
 
-moshinalar = ("bmw", "Mercedes", "Chevrolet")
+
+# print(mowna.keys())
+# print(mowna.values())
+
+# for kalit, qiymat in mowna.items():
+#     print(kalit, qiymat)
 
 
-moshinalar.append("Porsche") # ohiriga yangi qiymat qoshamiz 
 
-moshinalar.insert(1,"bugatti") #biz hohlagan index joyga hohlagan element qoshamiz 
 
-moshinalar.remove("Chevrolet") # biz hohlagan elementni ochiramiz 
+jurnal = {"Muhammad ali" : 9,
+          "Ali" : 10,
+          "Ahror" : 8,
+          "James" : 4,
+          "Murodjon" : 2}
 
-moshinalar.pop() # ehirigi elementni ochiradi
+eng_kattasi = max(jurnal.values())
+eng_kichigi = min(jurnal.values())
 
-print(moshinalar)
+for katta, baho in jurnal.items():
+    if baho == eng_kattasi:
+        print(katta, baho)
+    elif baho == eng_kichigi:
+        print(katta, baho)
+
+
+
+
+
+
+
+
