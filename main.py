@@ -29,10 +29,3 @@ for katta, baho in jurnal.items():
     elif baho == eng_kichigi:
         print(katta, baho)
 
-
-
-
-
-
-
-
