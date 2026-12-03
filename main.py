@@ -135,7 +135,7 @@ t = turtle.Turtle()
 t.shape("turtle")
 
 t.speed(4)
-t.pensize(3)
+t.pensize(5)
 t.color("orange", "gold")
 
 t.penup
