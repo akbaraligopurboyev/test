@@ -34,7 +34,7 @@
 # t = turtle.Turtle()
 
 
-# t.shape("triangle")
+# t.shape("turtle")
 # t.color("blue")
 
 # t.speed(1)
@@ -93,7 +93,7 @@
 # for i in range(1000):
 #     t.color(colors[i % 4])
 #     t.forward(i * 2)
-#     t.right(91)
+#     t.right(90)
 
 # turtle.done()
 
@@ -123,35 +123,107 @@
 
 
 
+# import turtle
+
+
+# screen = turtle.Screen()
+
+# screen.bgcolor("red")
+
+# t = turtle.Turtle()
+
+# t.shape("circle")
+
+# t.speed(4)
+# t.pensize(4)
+# t.color("orange", "gold")
+
+# t.penup
+# t.goto(31, 50)
+# t.begin_fill()
+
+# for point in range(5):
+#     t.forward(100)
+#     t.right(144)
+#     t.forward(100)
+#     t.left(72)
+# t.end_fill()
+
+# t.penup()
+# t.goto(0, -170)
+# t.color("white")
+# t.write("Zilola", align="center", font=("Arial", 26, "bold"))
+# t.hideturtle()
+# turtle.done()
+
+
+
+
+
+
 import turtle
 
 
 screen = turtle.Screen()
+screen.bgcolor("white")
 
-screen.bgcolor("black")
+
 
 t = turtle.Turtle()
 
-t.shape("turtle")
-
+t.shape("circle")
 t.speed(4)
-t.pensize(5)
-t.color("orange", "gold")
+t.pensize(4)
+t.color("blue", "red")
 
-t.penup
-t.goto(31, 50)
-t.begin_fill()
-
-for point in range(5):
-    t.forward(100)
-    t.right(144)
-    t.forward(100)
-    t.left(72)
-t.end_fill()
 
 t.penup()
-t.goto(0, -170)
+t.goto(31, 50)
+t.pendown()
+t.begin_fill()
+t.end_fill()
+
+
+t.left(90)
+t.forward(250)
+
+
+t.right(120)
+t.forward(250)
+
+
+t.right(150)
+t.forward(220)
+
+
+t.left(150)
+t.forward(250)
+
+
+
+
+
+t.right(150)
+t.forward(210)
+
+t.penup()
+t.goto(150, 100)
+t.pendown()
 t.color("white")
-t.write("Vietnam", align="center", font=("Arial", 26, "bold"))
-t.hideturtle()
+t.begin_fill()
+
+
+
+
+
+t.circle(30)
+for i in range(12):
+    
+    t.left(30)
+    t.forward(20)
+    t.right(30)
+
+
+t.end_fill()
+
 turtle.done()
