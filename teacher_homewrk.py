@@ -46,7 +46,7 @@ t.forward(210)
 t.penup()
 t.goto(150, 100)
 t.pendown()
-t.color("white")
+t.color("black")
 t.begin_fill()
 
 
@@ -56,6 +56,7 @@ t.begin_fill()
 t.circle(30)
 for i in range(12):
     
+
     t.left(30)
     t.forward(20)
     t.right(30)
