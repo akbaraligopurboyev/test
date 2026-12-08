@@ -1,4 +1,5 @@
-kunlar = ("Dushanba", "Seshanba", "Chorshanba", "Payshanba", "Juma", "Shanba", "yakshanba")
-print(len(kunlar))
 
-print(kunlar[0], kunlar[6])
+son = int(input("Soning gizni kiriting: "))
+
+for i in range(1, 11):
+    print(f"{son} * {i} = {i * son}")

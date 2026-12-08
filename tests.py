@@ -106,12 +106,10 @@ for i in range(1, 11):
 # 11 chi 
 
 
-son = 3
+son = int(input("Soning gizni kiriting: "))
 
 for i in range(1, 11):
-    if son % 3 == 0:
-        print(f"{son} * {i} = {son * i} ")
-
+    print(f"{son} * {i} = {i * son}")
 
 # 12 chi 
 
