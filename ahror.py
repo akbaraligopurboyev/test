@@ -1,3 +1,4 @@
-yosh = int(input("yoshing nechchida: "))
+kunlar = ("Dushanba", "Seshanba", "Chorshanba", "Payshanba", "Juma", "Shanba", "yakshanba")
+print(len(kunlar))
 
-print(yosh)
+print(kunlar[0], kunlar[6])
