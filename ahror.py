@@ -1,5 +1,5 @@
 
-son = int(input("Soning gizni kiriting: "))
-
-for i in range(1, 11):
-    print(f"{son} * {i} = {i * son}")
+for i in range(2, 11):
+    if i % 2 == 0:
+        print(i)
+end = "1"
