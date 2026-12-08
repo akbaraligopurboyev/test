@@ -227,3 +227,30 @@
 # t.end_fill()
 
 # turtle.done()
+
+
+
+# kunlar = ("Dushanba", "Seshanba", "Chorshanba", "Payshanba", "Juma", "Shanba", "yakshanba")
+# print(len(kunlar))
+
+
+# sonlar = [1, 2, 2, 3, 3, 3]
+# yangi = set(sonlar)
+# print(yangi)
+
+
+narx = {"non": 5000, "sut": 12000, "olma": 8000}
+nom = input("Nima olasiz: ")
+
+if nom in narx:
+    print("Mahsulot bor")
+else:
+    print("Bunday mahsulot yoq")
+
+son = int(input("Nechta olasiz: "))
+
+jami = narx[nom] * son
+
+
+print(jami)
+
