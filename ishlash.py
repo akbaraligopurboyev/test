@@ -1,14 +1,18 @@
-narx = {"non": 5000, "sut": 12000, "olma": 8000}
-nom = input("Nima olasiz: ")
 
-if nom in narx:
-    print("Mahsulot bor")
-else:
-    print("Bunday mahsulot yoq")
-
-son = int(input("Nechta olasiz: "))
-
-jami = narx(nom) * son
+def pulkop(hisoblash):
+    if hisoblash >= 500:
+        natija = hisoblash / 100 * 10
+        return hisoblash - natija
+    elif 200 <= hisoblash < 500:
+        natija = hisoblash / 100 * 5
+        return hisoblash - natija
+    
 
 
-print(jami)
+try:
+    hisoblash = int(input("Nech pulli mahsulot buldi: "))
+    print(pulkop(hisoblash))
+except ValueError:
+    print("Tugri pul kiriting: ")
+
+    

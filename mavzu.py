@@ -140,20 +140,32 @@
 #     print("Faqat son")
 
 
+# def pulkop(hisoblash):
+#     natija = hisoblash/100 * 10
+#     yigindi = hisoblash - natija
+    
+
+    
+# def pulortacha(hisoblash):
+#     natija = hisoblash/100 * 5
+#     yigindi = hisoblash - natija
+    
 
 
 try:
     hisoblash = int(input("Nech pulli mahsulot buldi: "))
-    if hisoblash >= 500000:
+    if hisoblash >= 500:
         natija = hisoblash/100 * 10
         yigindi = hisoblash - natija
         print(yigindi)
+    elif 200 <= hisoblash <= 500:
+        natija = hisoblash/100 * 5
+        yigindi = hisoblash - natija
+        print("sizdan chegirma bilan", yigindi)
+    else:
+        print("Sizdan" , hisoblash)
 
-
-
-
-
-except:
+except ValueError:
     print("pul kirit")
 
 
