@@ -14,5 +14,3 @@ try:
     print(pulkop(hisoblash))
 except ValueError:
     print("Tugri pul kiriting: ")
-
-    
