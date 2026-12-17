@@ -41,9 +41,9 @@
 
 son = 1
 
-while True:
-    if son == 6:
-        print(son)
-        break
+while son <= 6:
+
    
+    son += 1
     
+    print(son)
