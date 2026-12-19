@@ -129,7 +129,7 @@ hayvon2.introduce()
 hayvon2.make_sound()
 hayvon2.ovqat()
 
-hayvon3 = hayvon("Cow", 3, "qora-oq", "muuuuu", "ot")
+hayvon3 = hayvon("Cow", 3, "qora-oq", "muuuuu", "o't")
 hayvon3.introduce()
 hayvon3.make_sound()
 hayvon3.ovqat()
